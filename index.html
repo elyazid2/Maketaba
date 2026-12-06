@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Offline-first Quran reader: one-ayah reels reader and a Madinah Mushaf book with real page turning." />
+    <meta name="theme-color" content="#F6F0E3" />
+    <title>Quran — Ayah &amp; Mushaf Reader</title>
+    <script>
+      try { var s = JSON.parse(localStorage.getItem('quran-reader-v1') || '{}'); if (s.state && s.state.theme) document.documentElement.dataset.theme = s.state.theme; } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
