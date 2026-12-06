@@ -2,6 +2,12 @@
 
 This is the existing offline Quran web app wrapped in a Tauri v2 shell. The web app itself is unchanged apart from a relative-path Vite base (`base: "./"`).
 
+Node and Rust were installed into your home directory (not system-wide). In any new shell, run this first:
+
+```bash
+export PATH="$HOME/.local/nodejs/bin:$HOME/.cargo/bin:$PATH"
+```
+
 ## Run in development
 
 ```bash
